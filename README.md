@@ -116,7 +116,7 @@ turn took a median of 190 ms (max 302 ms); later turns took a median of 5 ms. Th
   - three alternative teams;
   - ten invented archetype teams;
   - a separate held-out set (`ho_*`, `wh_*`) used only for the final test.
-- Every result, including rejected ideas, is recorded in `EXPERIMENT_LOG.md`, with raw outputs in `results/`.
+- Raw outputs are in `results/`.
 
 ---
 
